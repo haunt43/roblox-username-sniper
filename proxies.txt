@@ -1,0 +1,3 @@
+# Paste your 100 webshare proxies here - one per line
+# Format: p.webshare.io:80:username:password
+# or: http://username:password@ip:port
